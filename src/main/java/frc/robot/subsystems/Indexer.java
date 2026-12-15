@@ -82,6 +82,7 @@ public class Indexer extends SubsystemBase{
     public Command indexCommand() {
         return runOnce(() -> index()); //! Check
     }
+    
     public Command stopCommand() {
         return runOnce(() -> stop());
     }

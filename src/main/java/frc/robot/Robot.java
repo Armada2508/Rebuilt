@@ -187,7 +187,7 @@ public class Robot extends TimedRobot {
 
         Command reverseRoller = Routines.spinRollerReverse(intake);
 
-        xboxController.rightTrigger().whileTrue(score).onFalse(stopShooter); 
+        xboxController.rightTrigger().whileTrue(score).onFalse(stopShooter);
 
         //xboxController.povLeft().onTrue(alignTurretToHub);
 

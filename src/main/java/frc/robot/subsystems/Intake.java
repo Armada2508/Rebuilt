@@ -119,7 +119,8 @@ public class Intake extends SubsystemBase {
         //     return false;
         // }
     // }
-        public Command stopArm() { //! Check if we need this
+
+    public Command stopArm() { //! Check if we need this
         return runOnce(() -> {
             extender.stopMotor();
         })
@@ -184,8 +185,6 @@ public class Intake extends SubsystemBase {
         )
         .withName("Spin roller");
     }
-
-
 
     /**
      * Sets the intake roller to stop
