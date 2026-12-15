@@ -61,9 +61,6 @@ public class Indexer extends SubsystemBase{
 
         sparkLeft.configure(leftConfig, ResetMode.kResetSafeParameters, PersistMode.kPersistParameters);
         sparkRight.configure(rightConfig, ResetMode.kResetSafeParameters, PersistMode.kPersistParameters);
-
-        // super important comment
-        
     }
 
     public void index() {
